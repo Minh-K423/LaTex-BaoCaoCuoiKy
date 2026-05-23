@@ -1,0 +1,69 @@
+\renewcommand{\arraystretch}{1}
+\begin{landscape}
+\fontsize{10pt}{13pt}\selectfont
+\vspace*{0.2cm}
+\subsection*{Bảng kết quả đánh giá}
+\addcontentsline{toc}{subsection}{Bảng kết quả đánh giá}
+
+% Định nghĩa lại cột: Dùng *{10} để lặp lại 10 cột, thêm \arraybackslash để trả lại quyền lực cho lệnh \\
+\begin{longtable}[l]{|>{\centering\arraybackslash}m{1.2cm}|>{\centering\arraybackslash}m{3cm}|*{10}{>{\centering\arraybackslash}p{1.35cm}|}}
+\hline
+\multirowcell{2}{\textbf{STT}}
+&\multirow{2}{*}{\diagbox[width=3.4cm, height=2.75cm]{\textbf{Tiêu chí}}{\textbf{Thành viên}}}
+& \scriptsize NGUYỄN MINH KHÔI 
+& \scriptsize LÊ KHÁNH NHẬT MINH 
+& \scriptsize PHẠM THẾ ANH 
+& \scriptsize TRẦN TRỌNG KHIÊM 
+& \scriptsize NGUYỄN THỊ NHƯ BÌNH 
+& \scriptsize LÊ NGUYỄN MINH HIẾU 
+& \scriptsize NGUYỄN HỒ MINH KHÔI 
+& \scriptsize PHAN VĂN ĐẠT
+& \scriptsize TRẦN ĐỨC HIẾU 
+& \scriptsize DƯƠNG ĐỨC TOÀN 
+\\
+\cline{3-12}
+
+& & 
+\scriptsize NHÓM TRƯỞNG 
+& \scriptsize THƯ KÝ 
+& \scriptsize THÀNH VIÊN 
+& \scriptsize THÀNH VIÊN 
+& \scriptsize THÀNH VIÊN 
+& \scriptsize THÀNH VIÊN 
+& \scriptsize THÀNH VIÊN 
+& \scriptsize THÀNH VIÊN 
+& \scriptsize THÀNH VIÊN
+& \scriptsize THÀNH VIÊN \\ 
+\hline
+
+% Đã xóa bỏ toàn bộ các lệnh \centering lặp lại ở các ô dữ liệu
+1 & \textbf{\footnotesize PHỐI HỢP TRONG NHÓM 25\%}
+& 100 & 100 & 100 & 100 & 100 & 100 & 98 & 100 & 100 & 100 \\ 
+\hline
+
+2 & \textbf{\footnotesize QUẢN LÝ CÔNG VIỆC 20\%}
+& 98 & 92 & 98 & 98 & 98 & 96 & 100 & 98 & 100 & 100 
+\\ \hline
+
+
+3 & \textbf{\footnotesize GIAO TIẾP (NGHE, VIẾT, TRAO ĐỔI)10\%}
+& 100 & 98 & 100 & 96 & 100 & 98 & 98 & 100 & 96 & 98 
+\\ 
+\hline
+
+
+4 & \textbf{\footnotesize GIẢI QUYẾT VẤN ĐỀ 20\%}
+& 100 & 98 & 100 & 96 & 98 & 98 & 98 & 100 & 96 & 94 
+\\
+\hline
+
+5 & \textbf{\footnotesize NỘI DUNG CÔNG VIỆC ĐƯỢC PHÂN 25\%}
+& 100 & 100 & 100 & 98 & 100 & 98 & 100 & 100 & 100 & 100 
+\\ 
+\hline
+
+\multicolumn{2}{|c|}{\footnotesize \textbf{TỔNG}} & 99.6 & 97.6 & 99.6 & 97.6 & 99.2 & 98 & 98.8 & 99.6 & 98.8 & 98.4 \\ \hline
+
+\end{longtable}
+
+\end{landscape}

@@ -1,0 +1,227 @@
+\documentclass[12pt, a4paper, twoside]{article} 
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{polyglossia}
+\setmainlanguage{vietnamese}
+\PolyglossiaSetup{vietnamese}{indentfirst=true}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{amsmath}
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{pdflscape}
+\usepackage{changepage}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{diagbox}
+\usepackage{ragged2e}
+\usepackage{needspace}
+\usepackage[export]{adjustbox}
+\usepackage{xcolor}
+\usepackage{titlesec}
+
+\setlength{\parindent}{1cm}
+\setlength{\parskip}{6pt}  
+
+\titleformat{\section}
+  {\normalfont\fontsize{14pt}{18pt}\selectfont\bfseries\centering} 
+  {\thesection.}                          
+  {0.5em}                                  
+  {\MakeUppercase}      
+
+\titleformat{\subsection}{\normalfont\fontsize{13pt}{15pt}\selectfont\bfseries}{\thesubsection.}{0.5em}{}
+
+\titleformat{\subsubsection}{\normalfont\fontsize{13pt}{16pt}\selectfont\bfseries}{\thesubsubsection.}{0.5em}{}
+
+%Label quyết định phần đứng trước tieeud dề, ví dụ \thesection thì ra 1 Mở đầu, \thesection. thì ra 1. Mở đầu
+
+\setcounter{secnumdepth}{4} % Cấp 4 sẽ được ĐÁNH SỐ (1.1.1.1)
+\setcounter{tocdepth}{4}    %Giúp nó hiện trên table of content
+\newcommand{\subsubsubsection}[1]{\paragraph{#1}\mbox{}\\} %Tạo lệnh mới \subsubsubsection
+% \mbox{}\\ giúp nó tự động xuống dòng sau khi gõ tiêu đề
+
+\onehalfspacing
+
+\geometry{top=2cm, bottom=2cm, left=3cm, right=2cm}
+\pagestyle{fancy}
+\fancyhf{}
+
+\lhead{BÁO CÁO KỸ NĂNG LÀM VIỆC NHÓM}
+\fancyfoot[C]{\thepage}
+
+\setlength{\headheight}{22pt}
+
+\makeatletter
+\renewcommand\@biblabel[1]{}
+\makeatother
+
+\raggedbottom
+
+\begin{document}
+
+\newgeometry{top=3cm, bottom=2cm, left=3cm, right=2cm}
+
+\begin{titlepage}
+
+    \definecolor{myblue}{RGB}{0, 0, 150}
+    \begin{tikzpicture}[remember picture, overlay]
+        \coordinate (TopLeft) at ($(current page.north west) + (2.5cm, -1.25cm)$);
+        \coordinate (BottomRight) at ($(current page.south east) + (-1cm, 1.25cm)$);
+    
+        \draw[line width=2pt, color=myblue!30!black] 
+                (TopLeft) rectangle (BottomRight);
+        
+        \draw[line width=0.5pt, color=blue!30!black] 
+                ($(TopLeft) + (0.15cm,-0.15cm)$) rectangle ($(BottomRight) + (-0.15cm,0.15cm)$);
+            
+        \fill[myblue!50!black] ($(TopLeft) + (-0.1cm, 0.1cm)$) rectangle ($(TopLeft) + (0.2cm, -0.2cm)$);
+        \fill[myblue!50!black] ($(TopLeft |- BottomRight) + (-0.1cm, -0.1cm)$) rectangle ($(TopLeft |- BottomRight) + (0.2cm, 0.2cm)$);
+        \fill[myblue!50!black] ($(BottomRight |- TopLeft) + (0.1cm, 0.1cm)$) rectangle ($(BottomRight |- TopLeft) + (-0.2cm, -0.2cm)$);
+        \fill[myblue!50!black] ($(BottomRight) + (0.1cm, -0.1cm)$) rectangle ($(BottomRight) + (-0.2cm, 0.2cm)$);
+    
+    \end{tikzpicture}
+    \centering
+
+    \vspace{-1.5cm}
+    
+    \begin{minipage}{0.1\textwidth}
+        \includegraphics[width = \linewidth]{Pictures/logo hcmus.png}
+    \end{minipage}
+    \hspace{0.1cm} %
+    \begin{minipage}{0.75\textwidth}
+        \centering
+        \fontsize{12pt}{16pt}\selectfont \textbf{ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH}\\
+        \fontsize{12pt}{16pt}\selectfont \textbf{TRƯỜNG ĐẠI HỌC KHOA HỌC TỰ NHIÊN} \\
+        \fontsize{12pt}{16pt}\selectfont \textbf{KHOA TOÁN - TIN HỌC}
+    \end{minipage}
+    \hspace{0.1cm} %
+    \begin{minipage}{0.1\textwidth}
+        \includegraphics[width = \linewidth]{Pictures/logo khoa math.png}
+    \end{minipage}
+
+    \vspace{1cm}
+    \fontsize{13pt}{16pt}\selectfont \textbf{BÁO CÁO MÔN HỌC} \\
+    \fontsize{13pt}{16pt}\selectfont \textbf{KỸ NĂNG LÀM VIỆC NHÓM VÀ HỌC TẬP}
+
+    \vspace{0.5cm}
+    \begin{flushleft}
+        \fontsize{13pt}{16pt}\selectfont \textbf{DỰ ÁN CUỐI KỲ:}
+    \end{flushleft}
+    
+    \vspace{0.5cm}
+    \fontsize{20}{24pt}\selectfont \textbf{TÌM HIỂU KỸ NĂNG}\\
+    \fontsize{20pt}{24pt}\selectfont \textbf{PROMPT ENGINEERING}\\
+    \vspace{0.5cm}
+    \begin{flushleft}
+        \fontsize{10pt}{12pt}\selectfont \textbf{NHÓM T6-08}\\
+        \fontsize{10pt}{12pt}\selectfont \textbf{NHÓM PHÁT TÀI PHÁT LỘC}\\
+    \end{flushleft}
+    
+    \vspace{0.5cm}
+    \begin{flushright}
+    \begin{minipage}{0.7\textwidth}
+        \fontsize{12pt}{14pt}\selectfont
+        \begin{tabular}{p{3cm} p{8cm}}
+            \textbf{Giảng viên:} & Th.S Đinh Thị Kim Liên \\
+                                 & Th.S Đinh Quốc Tuấn \\[6pt]
+            \raggedright \textbf{Sinh viên thực hiện:} & 
+            \begin{minipage}[t]{7cm}
+            \begin{enumerate}
+                \item Nguyễn Minh Khôi - 25280112
+                \item Lê Khánh Nhật Minh - 25280026
+                \item Phạm Thế Anh - 25280094
+                \item Nguyễn Hồ Minh Khôi - 25280111
+                \item Trần Trọng Khiêm - 25280020
+                \item Phan Văn Đạt - 25280012
+                \item Nguyễn Thị Như Bình - 25280096
+                \item Lê Nguyễn Minh Hiếu - 25280101
+                \item Dương Đức Toàn - 25280075
+                \item Trần Đức Hiếu - 25280017
+            \end{enumerate}
+            \end{minipage}
+        \end{tabular}
+    \end{minipage}
+    \end{flushright}
+
+    \vspace{0.75cm}
+    \fontsize{10}{14}\selectfont \textbf{\textit{TPHCM, NGÀY 12 THÁNG 05 NĂM 2026}}
+        
+\end{titlepage}
+
+\restoregeometry
+
+\newpage
+
+\pagenumbering{roman}
+
+\include{LoiCamOn}
+
+\include{MucLuc}
+
+\pagenumbering{arabic}
+
+\setcounter{page}{1}
+
+\include{Chuong1}
+
+\include{Chuong2}
+
+\include{Chuong3}
+
+\include{Chuong4}
+
+\include{Chuong5}
+
+\include{Chuong6}
+
+\include{Chuong7.tex}
+
+\section*{TÀI LIỆU THAM KHẢO}
+\input{TaiLieuThamKhao}
+
+\newpage
+
+\thispagestyle{empty}
+\vspace*{\fill} 
+
+\begin{center}
+    \section*{\Huge \textbf{PHỤ LỤC}} 
+    \addcontentsline{toc}{section}{PHỤ LỤC}
+\end{center}
+\vspace*{\fill} 
+
+\newpage 
+
+\include{Phuluc/1}
+
+\include{Phuluc/2}
+
+\include{Phuluc/3}
+
+\include{Phuluc/4}
+
+\include{Phuluc/5}
+
+\include{Phuluc/6}
+
+\include{Phuluc/7}
+
+\include{Phuluc/8}
+
+\end{document}

@@ -1,0 +1,51 @@
+\newgeometry{top=3cm, bottom=3cm, left=3cm, right=2cm}
+\begin{landscape}
+    \vspace*{0.5cm}
+
+    \subsection*{Bảng tiêu chí đánh giá từng thành viên}
+    \addcontentsline{toc}{subsection}{Bảng tiêu chí đánh giá}
+    \renewcommand{\arraystretch}{1.2} % Ép khoảng cách dòng lại để không bị tràn chiều dọc
+    \scriptsize % Giảm cỡ chữ để vừa khít chiều cao của trang
+    
+    \noindent\begin{xltabular}{\linewidth}{|c| >{\centering\arraybackslash}p{2cm} | >{\raggedright\arraybackslash}X | >{\raggedright\arraybackslash}X | >{\raggedright\arraybackslash}X | >{\raggedright\arraybackslash}X |}
+    \hline
+    \multirow{2}{*}{\textbf{STT}} & \multirow{2}{*}{\textbf{TIÊU CHÍ}} & \multicolumn{1}{c|}{\textbf{100\% - 80\%}} & \multicolumn{1}{c|}{\textbf{$\ge$ 60\%}} & \multicolumn{1}{c|}{\textbf{$\ge$ 40\%}} & \multicolumn{1}{c|}{\textbf{$<$ 40\%}} \\
+    \cline{3-6}
+    & & \multicolumn{1}{c|}{\textbf{1}} & \multicolumn{1}{c|}{\textbf{2}} & \multicolumn{1}{c|}{\textbf{3}} & \multicolumn{1}{c|}{\textbf{4}} \\
+    \hline
+    \textbf{1} & \textbf{THAM DỰ \& PHỐI HỢP TRONG NHÓM 25\%} &
+    - Vắng 0 buổi họp nhóm.\newline - Tham gia thảo luận $\ge$ 3 ý kiến.\newline - Vi phạm 0 lần nội quy nhóm.\newline - Đọc bài của các thành viên khác $\ge$ 90\% &
+    - Vắng 1 buổi họp nhóm.\newline - Tham gia thảo luận $\ge$ 2 ý kiến.\newline - Vi phạm 1 lần nội quy nhóm.\newline - Đọc bài của các thành viên khác 70\%-90\% &
+    - Vắng 2 buổi họp nhóm.\newline - Tham gia thảo luận $\ge$ 1 ý kiến.\newline - Vi phạm 2 lần nội quy nhóm.\newline - Đọc bài của các thành viên khác 50\%-70\% &
+    - Vắng $\ge$ 3 buổi họp nhóm.\newline - Tham gia thảo luận 0 ý kiến.\newline - Vi phạm $\ge$ 3 lần nội quy nhóm.\newline - Đọc bài của các thành viên khác $<$ 50\% \\
+    \hline
+    
+    \textbf{2} & \textbf{QUẢN LÝ CÔNG VIỆC 20\%} &
+    - Trễ deadline 0 lần.\newline - Đủ nội dung $\ge$ 90\%.\newline - Nội dung chính xác $\ge$ 90\% theo đề tài. &
+    - Trễ deadline 1 lần.\newline - Đủ nội dung $\ge$ 70\%.\newline - Nội dung chính xác $\ge$ 70\% theo đề tài. &
+    - Trễ deadline 2 lần.\newline - Đủ nội dung $\ge$ 50\%.\newline - Nội dung chính xác $\ge$ 50\% theo đề tài. &
+    - Trễ deadline $\ge$ 3 lần.\newline - Đủ nội dung $<$ 50\%.\newline - Nội dung chính xác $<$ 50\% theo đề tài. \\
+    \hline
+    
+    \textbf{3} & \textbf{GIAO TIẾP (NGHE, VIẾT, TRAO ĐỔI) 10\%} &
+    - Thái độ nhiệt tình, vui vẻ, chân thành.\newline - Không nói tục, khiêu khích, chỉ trích.\newline - Hỗ trợ thành viên khác $\ge$ 3 lần. &
+    - Thái độ nhiệt tình, vui vẻ, chân thành.\newline - Không nói tục, khiêu khích, chỉ trích.\newline - Hỗ trợ thành viên khác 2 lần. &
+    - Thái độ nhiệt tình, vui vẻ, chân thành.\newline - Không nói tục, khiêu khích, chỉ trích.\newline - Hỗ trợ thành viên khác 1 lần. &
+    - Thái độ lạnh nhạt, không trả lời tin nhắn nhóm.\newline - Không nói tục, khiêu khích, chỉ trích.\newline - Hỗ trợ thành viên khác 0 lần. \\
+    \hline
+    
+    \textbf{4} & \textbf{GIẢI QUYẾT VẤN ĐỀ 20\%} &
+    - Phát hiện vấn đề $\ge$ 3 lần.\newline - So sánh và tìm giải pháp $\ge$ 3 lần. &
+    - Phát hiện vấn đề $\ge$ 2 lần.\newline - So sánh và tìm giải pháp $\ge$ 2 lần. &
+    - Phát hiện vấn đề $\ge$ 1 lần.\newline - So sánh và tìm giải pháp $\ge$ 1 lần. &
+    - Phát hiện vấn đề 0 lần.\newline - So sánh và tìm giải pháp 0 lần. \\
+    \hline
+    
+    \textbf{5} & \textbf{NỘI DUNG BÀI VIẾT (CÔNG VIỆC) ĐƯỢC PHÂN CÔNG 25\%} &
+    - Bài viết 0-3 lỗi chính tả.\newline - Bài viết trình bày đúng định dạng.\newline - Bài viết có nguồn trích dẫn có tài liệu tham khảo.\newline - Đảm bảo sử dụng AI $\le$ 30\%.\newline - Công việc được giao hoàn thành $\ge$ 90\%. &
+    - Bài viết 3-6 lỗi chính tả.\newline - Bài viết trình bày đúng định dạng.\newline - Bài viết có nguồn trích dẫn có tài liệu tham khảo.\newline - Đảm bảo sử dụng AI $\le$ 30\%.\newline - Công việc được giao hoàn thành $\ge$ 70\%. &
+    - Bài viết 6-10 lỗi chính tả.\newline - Bài viết trình bày đúng định dạng.\newline - Bài viết có nguồn trích dẫn có tài liệu tham khảo.\newline - Đảm bảo sử dụng AI $\le$ 30\%.\newline - Công việc được giao hoàn thành $\ge$ 50\%. &
+    - Bài viết $\ge$ 10 lỗi chính tả.\newline - Bài viết trình bày không đúng định dạng.\newline - Không có nguồn trích dẫn có tài liệu tham khảo.\newline - Đảm bảo sử dụng AI $>$ 30\%.\newline - Công việc được giao hoàn thành $<$ 50\%. \\
+    \hline
+    \end{xltabular}
+\end{landscape}
